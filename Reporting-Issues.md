@@ -12,6 +12,7 @@ Remember: If you are the first one to report a bug, then **the fix is named afte
 
 ## Notes
 
-* Only the current version of WordPress is supported.  Please make sure your version of WordPress is up to date before reporting an issue.
+* Only the [current version of WordPress][wp-dl] is supported.  Please make sure your version of WordPress is up to date before reporting an issue.
 
-[issues]: [https://github.com/archetyped/simple-lightbox/issues]
+[issues]: https://github.com/archetyped/simple-lightbox/issues
+[wp-dl]: http://wordpress.org/download/
