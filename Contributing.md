@@ -1,4 +1,4 @@
-User and third-party developer feedback is huge.  You're experiencing an issue, want a new feature, or just want to shout to the mountains about how much you love Simple Lightbox?  Here's how to do it and get the best outcome.
+User feedback is huge.  You're experiencing an issue, want a new feature, or just want to shout to the mountains about how much you love Simple Lightbox?  Here's how to do it and get the best outcome.
 
 ## Getting Started
 
