@@ -1,5 +1,3 @@
-# Troubleshooting Plugin Conflicts
-
 SLB activates links in your site's content using WordPress' recommended approach. However, themes or other plugins sometimes override plugins the normal way content is loaded that may affect plugins that work in harmony with WP, such as SLB.
 
 If you are experiencing a problem with SLB, you may have other code that is causing a conflict with SLB.  The solution is to identify what code is causing the conflict.
