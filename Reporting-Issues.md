@@ -7,8 +7,11 @@ Think you've found a bug?  Awesome!  I'd love to hear about it.
 * Make sure you are using the [latest version of WordPress][wp-dl].  SLB only officially supports the latest version of WordPress.
 * Make sure you are using the latest version of SLB as your issue may have already been resolved in an update
 * If you've recently updated SLB, make sure you've cleared your browser's cache completely to load the latest code
-* Deactivate other plugins and custom themes (e.g. use the default theme) to confirm that the issue you are experiencing is connected to SLB
-* Check for [conflicts with other plugins][plug-conflicts]
+* Confirm that your site is loading the version of jQuery officially supported by WordPress (currently: 1.10.2).
+    1. Drag the [jQuery Check][jqcheck] bookmarklet to your browser's bookmark toolbar.
+    2. Open your website and click on the bookmarklet when the site has fully loaded.
+    3. If an outdated version of jQuery is being loaded then identify the theme or plugin that is loading it and remove it (see below for instructions).
+* Check for [conflicts with the theme or other plugins][plug-conflicts]
 
 ## Report that Issue
 
@@ -27,3 +30,4 @@ Remember: If you are the first one to report a bug, then **the fix is named afte
 [wp-dl]: http://wordpress.org/download/
 [plug-conflicts]: Troubleshooting-Plugin-Conflicts "Troubleshooting Plugin Conflicts"
 [issue-search-help]: https://help.github.com/articles/searching-issues "Help: Searching Issues"
+[jqcheck]: http://archetyped.com/know/jquery-check/ "jQuery Check Bookmarklet"
