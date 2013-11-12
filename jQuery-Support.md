@@ -4,7 +4,9 @@ Simple Lightbox supports the version jQuery officially included with and support
 
 ## Outdated Versions
 
-Some themes or plugins will override WordPress' official version of jQuery and instead load an outdated version of jQuery.  Here is how you can check to make sure the correct version of jQuery is being loaded:
+Some themes or plugins will override WordPress' official version of jQuery and instead load an outdated version of jQuery.  This can cause issues with WordPress and other plugins.
+
+Here is how you can check to make sure the correct version of jQuery is being loaded:
 
 1. Get the [jQuery Check][jqcheck] bookmarklet.
 2. Open your website and click on the bookmarklet when the site has fully loaded.
