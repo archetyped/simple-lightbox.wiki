@@ -16,3 +16,7 @@ For example, here is the title precedence for images (ordered from highest to lo
 1. **Title** field from WordPress' media library
 1. Image's `alt` attribute
 1. Link text
+
+## Notes
+
+* Titles are required by WordPress for media added to the library.  If a custom title is not set, WordPress generates a default title using the name of the uploaded file (basically the file name without the extension).
