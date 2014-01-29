@@ -6,6 +6,7 @@
 ## Server Environment
 
 SLB shares the [same server requirements as WordPress][wpr] itself.
+Note: cURL must support local requests.
 
 ## Theme
 
