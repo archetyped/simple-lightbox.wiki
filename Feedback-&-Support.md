@@ -1,4 +1,4 @@
-<!-- --- title: New Title -->
+Title: A New Title
 
 ## Choose your own adventure
 
