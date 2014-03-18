@@ -2,11 +2,11 @@
 
 Select what you would like to do:
 
-* [Get Support](#support)
+* [Get Support](#get-support)
 * [Request a Feature](#feature)
 * [Provide Feedback](#feedback)
 
-## Get Support  {#support}
+## Get Support
 
 Experiencing an issue?  Getting support is easy!
 
@@ -14,11 +14,11 @@ Experiencing an issue?  Getting support is easy!
 
 The fastest way to resolve your issue is to resolve it yourself!  Many issues can be solved without even having to wait for a response by using existing resources.
 
-* **Search** using the text box at the top of this page to find documentation or existing issues related to your issue.  If your issue has been previously reported, you can add additional information to the existing report that may help to resolve the issue.
-* **Confirm** that your site meets the necessary [requirements].
-* **Update** your version of Simple Lightbox as your issue may have been resolved an update.
-* **Clear** your browser's cache and test your site again to make sure the browser is using the latest code.
-* **Identify** [conflicts with the theme or other plugins][plug-conflicts]
+1. **Confirm** that your site meets the necessary [requirements].
+2. **Update** your version of Simple Lightbox as your issue may have been resolved an update.
+3. **Clear** your browser's cache and test your site again to make sure the browser is using the latest code.
+4. **Identify** [conflicts with the theme or other plugins][plug-conflicts]
+5. **Search** using the text box at the top of this page to find documentation or existing issues related to your issue.  If your issue has been previously reported, you can add additional information to the existing report that may help to resolve the issue.
 
 ### Report an Issue
 
