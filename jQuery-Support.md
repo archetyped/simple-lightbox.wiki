@@ -1,6 +1,6 @@
 Simple Lightbox supports the version jQuery officially included with and supported by WordPress
 
-**Current jQuery version supported by WordPress:** 1.10.2
+**Current jQuery version supported by WordPress:** 1.11.0
 
 ## Outdated Versions
 
