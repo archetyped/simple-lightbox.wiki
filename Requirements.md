@@ -7,7 +7,12 @@
 
 SLB shares the [same server requirements as WordPress][wpr] itself.
 
-* Note: cURL must support local requests.
+### cURL Support
+
+WordPress may use cURL for some of the built-in functions that SLB uses.  As such:
+
+* cURL must be enabled for PHP
+* cURL must be enabled for local requests
 
 ## Theme
 
