@@ -9,7 +9,7 @@
 ## Support & Troubleshooting
 
 * [Requirements](./Requirements "Requirements") - Requirements for running SLB.
-    * [Bonus: jQuery Support](./jQuery-Support "jQuery Support")
+    * Bonus: [jQuery Support](./jQuery-Support "jQuery Support")
 * [Troubleshooting Plugin/Theme Conflicts](./Troubleshooting-Plugin-Conflicts "Troubleshooting Plugin/Theme Conflicts") - How to determine if another plugin or theme is conflicting with SLB's functionality on your site.
 * [Lightbox not working on New Posts?](./Lightbox-not-working-on-New-Posts "Lightbox not working on New Posts") - Some quick tips if SLB does appear to be working for new posts.
 * [Feedback & Support](./Feedback-&-Support) - Submit a feature request to improve SLB or create a ticket to get support on an issue you are experiencing.
