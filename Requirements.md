@@ -14,6 +14,8 @@ WordPress may use cURL for some of the built-in functions that SLB uses.  As suc
 * cURL must be enabled for PHP
 * cURL must be enabled for local requests
 
+You may have to contact your web hosting provider to have cURL configured as above.  Based on reports from others, you may have to contact your web hosting provider a few times for your issue to be looked into more fully.
+
 ## Theme
 
 Themes must uses the following template tags to be compatible with SLB.  These tags are standard in any professional theme.
