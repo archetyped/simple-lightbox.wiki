@@ -24,3 +24,11 @@ if ( function_exists('slb_activate') ) {
 }
 echo $content;
 ```
+
+### Parameters
+
+These are the parameters that can be passed to `slb_activate()`
+
+* `$content` (`string`) Content containing links to be activated
+* `$group` (`string`) Name of group to add activate links to in lightbox (e.g. for slideshows)
+    * **Note:** Grouping must be enabled in SLB's admin settings for this parameter to have any effect.
