@@ -46,8 +46,8 @@ If you have a comment regarding Simple Lightbox that you'd like to share, send y
 
 [Provide Feedback][feedback-new]
 
-[requirements]: ../wiki/Requirements "SLB Requirements"
-[plug-conflicts]: ../wiki/Troubleshooting-Plugin-Conflicts "Troubleshooting Plugin Conflicts"
+[requirements]: Requirements "SLB Requirements"
+[plug-conflicts]: Troubleshooting-Plugin-Conflicts "Troubleshooting Plugin Conflicts"
 [issue-new]: ../issues/new?title=Issue%3A%20&body=%23%23%20Description%20of%20Problem%0A%0A%0A%0A%23%23%20Details%0A%0A*%20URL%20of%20Page%20exhibiting%20problem%3A%20%0A*%20Browser(s)%20exhibiting%20problem%20(Firefox%2C%20Chrome%2C%20etc.)%3A%20%0A*%20Version%20of%20SLB%20Installed%3A%20%0A*%20Other%20plugins%20installed%3A%20 "Report an Issue"
 [feature-new]: ../issues/new?title=Request%3A%20&body=%23%23%20Description%20of%20feature%0A%0A%0A%0A%23%23%20This%20feature%20would%20be%20used%20to%0A%0A%0A%0A%23%23%20If%20you%20added%20this%20feature%2C%20I%20would%3A%0A%0Aa%29%20Eat%20my%20hat%0Ab%29%20Jump%20for%20joy%0Ac%29%20Shave%20my%20cat%0Ad%29%20All%20of%20the%20above "Request a feature"
 [feedback-new]: ../issues/new?title=Feedback%3A%20&body= "Provide Feedback"
