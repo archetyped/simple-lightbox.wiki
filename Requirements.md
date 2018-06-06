@@ -1,11 +1,16 @@
 ## WordPress
 
-* Simple Lightbox only officially supports the latest version of [WordPress][wp]
+* Simple Lightbox only officially supports the [latest version of WordPress][wpd].
 * SLB requires the jQuery library officially included with WordPress. If any other version is loaded (manually or by other plugins/themes), SLB may not function properly.  More information on [jQuery support][jq].
 
 ## Server Environment
 
-SLB shares the [same server requirements as WordPress][wpr] itself.
+SLB shares the [same recommended server requirements as WordPress][wpr] itself.
+
+### Minimum Requirements
+
+* PHP: 5.4
+* MySQL: 5.0
 
 ### cURL Support
 
@@ -25,6 +30,6 @@ Themes must uses the following template tags to be compatible with SLB.  These t
 * `the_content()`
 
 
-[wp]: http://wordpress.org/ "WordPress"
+[wpd]: https://wordpress.org/download/ "Get latest version of WordPress"
 [wpr]: http://wordpress.org/about/requirements/ "WordPress Requirements"
 [jq]: jQuery-Support "jQuery Support"
