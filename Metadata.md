@@ -11,7 +11,7 @@ Since an item's title value can come from various places, SLB has a built-in tit
 For example, here is the title precedence for images (ordered from highest to lowest priority):
 
 1. Manually-set link `title` attribute
-1. Manually-set caption
+1. Manually-set caption (i.e. text accompanying thumbnail in post)
 1. **Caption** field from WordPress' media library
 1. **Title** field from WordPress' media library
 1. Image's `alt` attribute
