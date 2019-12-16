@@ -9,7 +9,7 @@ SLB shares the [same recommended server requirements as WordPress][wpr] itself.
 
 ### Minimum Requirements
 
-* PHP: 5.4
+* PHP: 7.2
 * MySQL: 5.0
 
 ### cURL Support
