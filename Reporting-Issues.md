@@ -2,24 +2,23 @@ Think you've found a bug?  Awesome!  I'd love to hear about it.
 
 ## First Steps
 
-* [Search][issues] to see if the issue has already been reported.  You can add additional information to an existing report that may help to resolve the issue.
-    * [More information on searching issues][issue-search-help]
-* Make sure your site meets the necessary [requirements].
-* Make sure you are using the latest version of SLB as your issue may have already been resolved in an update
-* If you've recently updated SLB, make sure you've cleared your browser's cache completely to load the latest code
-* [Check your version of jQuery][jqcheck]
-* Check for [conflicts with the theme or other plugins][plug-conflicts]
+1. **Confirm** that your site meets the necessary [requirements].
+2. **Update** your version of Simple Lightbox as your issue may have been resolved an update.
+3. **Clear** your browser's cache and test your site again to make sure the browser is using the latest code.
+4. **Search** using the text box at the top of this page to find documentation or existing issues related to your issue.  If your issue has been previously reported, you can add additional information to the existing report that may help to resolve the issue ([more details on searching issues][issue-search-help]).
+5. **Identify** [conflicts with a theme or other plugins][plug-conflicts]
 
-## Report that Issue
+### Report an Issue
 
-When reporting an issue, please provide the following information to get the issue resolved as quickly as possible:
+If the issue you are experiencing has not previously been reported, you can create a new support ticket using the following link and providing the requested details:
 
-* URL of page exhibiting bug
-* Version of SLB installed
-* Other plugins installed
-* Browser(s) with issue (Firefox, Chrome, etc.)
+* Description of the issue.
+* URL of Page exhibiting the issue.
+* Version of SLB installed.
+* Other plugins installed.
+* Browser(s) with issue (Firefox, Chrome, etc.).
 
-Remember: If you are the first one to report a bug, then **the fix is named after you**.
+Remember: If you are the first to report a bug, then **the fix is named after you**.
 
 [Report your issue now][issue-new]
 

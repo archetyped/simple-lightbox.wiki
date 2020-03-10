@@ -17,12 +17,13 @@ The fastest way to resolve your issue is to resolve it yourself!  Many issues ca
 1. **Confirm** that your site meets the necessary [requirements].
 2. **Update** your version of Simple Lightbox as your issue may have been resolved an update.
 3. **Clear** your browser's cache and test your site again to make sure the browser is using the latest code.
-4. **Search** using the text box at the top of this page to find documentation or existing issues related to your issue.  If your issue has been previously reported, you can add additional information to the existing report that may help to resolve the issue.
-5. **Identify** [conflicts with the theme or other plugins][plug-conflicts]
+4. **Search** using the text box at the top of this page to find documentation or existing issues related to your issue.  If your issue has been previously reported, you can add additional information to the existing report that may help to resolve the issue ([more details on searching issues][issue-search-help]).
+5. **Identify** [conflicts with a theme or other plugins][plug-conflicts]
+
 
 ### Report an Issue
 
-If the issue you are experiencing has not previously been reported, you can create a new ticket to get support using the following link and providing the requested details:
+If the issue you are experiencing has not previously been reported, you can create a new support ticket using the following link and providing the requested details:
 
 [Report an Issue][issue-new]
 
@@ -47,6 +48,7 @@ If you have a comment regarding Simple Lightbox that you'd like to share, send y
 [Provide Feedback][feedback-new]
 
 [requirements]: Requirements "SLB Requirements"
+[issue-search-help]: https://help.github.com/articles/searching-issues "Help: Searching Issues"
 [plug-conflicts]: Troubleshooting-Plugin-Conflicts "Troubleshooting Plugin Conflicts"
 [issue-new]: ../issues/new?template=0_support-ticket.md&title=%5BSupport%5D+ "Report an Issue"
 [feature-new]: ../issues/new?template=1_feature-request.md&title=%5BRequest%5D+ "Request a feature"
