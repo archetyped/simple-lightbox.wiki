@@ -37,7 +37,7 @@ These are the parameters that can be passed to `slb_activate()`
 
 #### Display post thumbnail in lightbox
 
-📒 **Note:** Code should be added to post loop.
+📒 **Note:** Code should be added to [a theme's post loop](https://developer.wordpress.org/themes/basics/the-loop/).
 
 ```php
 // Link post thumbnail to full-size image.
