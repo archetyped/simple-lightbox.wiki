@@ -23,7 +23,7 @@ Remember: If you are the first to report a bug, then **the fix is named after yo
 [Report your issue now][issue-new]
 
 [issues]: ../issues/
-[issue-new]: ../issues/new?template=0_support-ticket.md&title=%5BSupport%5D+ "Report an issue"
+[issue-new]: ../issues/new?labels=support&template=0_support-ticket.md&title= "Report an Issue"
 [wp-dl]: http://wordpress.org/download/
 [plug-conflicts]: Troubleshooting-Plugin-Conflicts "Troubleshooting Plugin Conflicts"
 [issue-search-help]: https://help.github.com/articles/searching-issues "Help: Searching Issues"
