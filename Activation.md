@@ -7,9 +7,9 @@ The following content areas are supported by default:
 * Posts/Pages (including custom post types)
 * Widgets
 
-Support for additional content areas can be enabled via add-ons:
+Support for additional content areas can be enabled via extensions:
 
-*(Coming Soon)*
+* [WooCommerce Extension](https://archetyped.com/lab/slb-woocommerce-beta/) - Adds support for WooCommerce product content areas (product gallery, short description, etc.).
 
 ## Manual Activation
 
