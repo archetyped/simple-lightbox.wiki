@@ -6,6 +6,7 @@ The following content areas are supported by default:
 
 * Posts/Pages (including custom post types)
 * Widgets
+* Menus
 
 Support for additional content areas can be enabled via extensions:
 
