@@ -11,6 +11,7 @@ The following content areas are supported by default:
 Support for additional content areas can be enabled via extensions:
 
 * [WooCommerce Extension](https://archetyped.com/lab/slb-woocommerce-beta/) - Adds support for WooCommerce product content areas (product gallery, short description, etc.).
+* [Request support for a content area](https://github.com/archetyped/simple-lightbox/issues/new?assignees=&labels=enhancement&template=1_feature-request.md&title=%5BRequest%5D%3A+) - Support for content areas is driven my your suggestions.
 
 ## Manual Activation
 
