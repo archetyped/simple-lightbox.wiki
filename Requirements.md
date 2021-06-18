@@ -21,6 +21,8 @@ WordPress may use cURL for some of the built-in functions that SLB uses.  As suc
 
 You may have to contact your web hosting provider to have cURL configured as above.  Based on reports from others, you may have to contact your web hosting provider a few times for your issue to be looked into fully by your host's support staff.
 
+### HTTP Authentication
+
 **Note:** ["Basic" HTTP authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) (e.g. requiring a username/password to access the entire site) can block the loading of files and prevent SLB from functioning properly.
 
 ## Theme
