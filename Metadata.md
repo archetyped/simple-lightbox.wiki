@@ -8,13 +8,13 @@ SLB can display virtually all of an item's metadata using template tags.  Availa
 
 Since an item's title value can come from various places, SLB has a built-in title precedence that uses the highest-priority value available.
 
-For example, here is the title precedence for images (ordered from highest to lowest priority):
+For example, here is the title precedence for image links (ordered from highest to lowest priority):
 
 1. Manually-set link `title` attribute
 1. Manually-set caption (i.e. text accompanying thumbnail in post)
 1. **Caption** field from WordPress' media library
 1. **Title** field from WordPress' media library
-1. Image's `alt` attribute
+1. Enclosed image's `alt` attribute
 1. Link text
 
 ## Notes
