@@ -6,6 +6,7 @@ Themes allow you to fully customize the appearance and behavior of the lightbox.
 
 ## Resources
 
+* [Starter Theme](https://github.com/archetyped/slb-theme-example) - for use with theme building tutorials below.
 * [Anatomy of a Theme][thm-overview] - An overview of themes in SLB
 * [Customizing Theme Layouts][thm-layout] - A guide on theme layouts and the template tags you can use to customize the lightbox's content
 * [Customizing Theme Styles][thm-styles] - Use CSS to customize the lightbox's appearance.
