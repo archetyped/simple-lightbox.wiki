@@ -2,6 +2,8 @@ SLB activates links in your site's content using WordPress' recommended approach
 
 If you are experiencing a problem with SLB, you may have other code that is causing a conflict with SLB.  The solution is to identify what code is causing the conflict.
 
+**Important:** Temporarily disable any caching functionality (plugins, server settings, etc.) while testing for conflicts to ensure that all updates are loaded properly.
+
 ## Themes
 
 Determining if a theme is a causing a conflict with SLB is simple:
